@@ -1,3 +1,3 @@
-Welcome to the rep_conflicto wiki!
-
-Esta es mi primera pagina de la rama
+# *Glosario de funciones de la aplicación*
+# 1
+* *1.1* . Lista de clases
